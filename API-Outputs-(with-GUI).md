@@ -3,8 +3,12 @@ This documentation summarizes how to configure API outputs on the OntoME GUI and
 # API OWL (WissKI) Output
 
 ## Settings:
-* **uri_version** _(default: false)_: Determines whether the URI should be root (= false) or belong to a version (= true).
-* **entity_label** _(default: false)_: Determines whether the entity should be labeled in the URI. (e.g: C1 or C1_label)
+* **uri_version** 
+  * default: _false_
+  * Determines whether the URI should be root (_false_) or belong to a version (_true_).
+* **entity_label**
+  * default: _false_
+  * Determines whether the entity should be labeled in the URI. (e.g: _C1_ or _C1_label_)
 
 # API SHACL Output
 
