@@ -1,6 +1,6 @@
 This documentation summarizes how to configure API outputs on the OntoME GUI and details the outputs.
 
-# API OWL (WissKI) Output
+# API OWL (WissKI)
 
 ## Settings
 * **uri_version** 
@@ -10,7 +10,10 @@ This documentation summarizes how to configure API outputs on the OntoME GUI and
   * default: _false_
   * Determines whether the entity should be labeled in the URI. (e.g: _C1_ or _C1_label_)
 
-# API SHACL Output
+## Output
+
+# API SHACL
 
 ## Settings
-Text
+
+## Output
