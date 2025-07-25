@@ -4,6 +4,6 @@ This documentation summarizes how to configure API outputs on the OntoME GUI and
 
 Text
 
-# API SHCAL Output
+# API SHACL Output
 
 Text
