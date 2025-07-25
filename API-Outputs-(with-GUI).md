@@ -2,7 +2,7 @@ This documentation summarizes how to configure API outputs on the OntoME GUI and
 
 # API OWL (WissKI) Output
 
-## Settings:
+## Settings
 * **uri_version** 
   * default: _false_
   * Determines whether the URI should be root (_false_) or belong to a version (_true_).
@@ -12,5 +12,5 @@ This documentation summarizes how to configure API outputs on the OntoME GUI and
 
 # API SHACL Output
 
-## Settings:
+## Settings
 Text
