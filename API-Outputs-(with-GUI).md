@@ -58,7 +58,47 @@ Here is a (real) example:
 
 
 # API SHACL
-
+This API allows you to export data from your profile in SHACL, in turtle format.
 ## Settings
-
+[Work in progress]
 ## Output
+* The set of prefixes
+```ttl
+@prefix ex: <http://www.example.org/example/>.
+* The class set, defined by NodeShapes and their specific properties (rdfs:label, rdfs:comment, and possibly associated properties)
+> Here a real example:
+```ttl
+sdh-shacl:sdh-slc_C9_Shape a sh:NodeShape ;
+        sh:targetClass sdh-slc:C9 ;
+        sh:name "Relationship";
+    
+        sh:property [
+            sh:path rdfs:label ;
+            sh:name "Label";
+            sh:datatype xsd:string;
+            sh:order 1; 
+            sh:maxCount 1;
+            ];
+    
+        sh:property [
+            sh:path rdfs:comment ;
+            sh:name "Description";
+            sh:datatype xsd:string;
+            sh:order 2; 
+            ];
+
+        sh:property [
+            sh:path sdh-short:P1 ;
+            sh:name "Standard Date-Time";
+            sh:datatype xsd:string;
+            sh:order 3;
+            ];
+    
+        sh:property [
+            sh:path sdh-slc:P20 ;
+            sh:name "had partner" ;
+            sh:class crm:E21 ;
+            sh:maxCount 2 ;
+        ];
+    .
+```
