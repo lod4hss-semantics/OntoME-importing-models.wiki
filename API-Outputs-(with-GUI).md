@@ -65,6 +65,7 @@ This API allows you to export data from your profile in SHACL, in turtle format.
 * The set of prefixes
 ```ttl
 @prefix ex: <http://www.example.org/example/>.
+```
 * The class set, defined by NodeShapes and their specific properties (rdfs:label, rdfs:comment, and possibly associated properties)
 > Here a real example:
 ```ttl
