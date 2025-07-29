@@ -5,7 +5,7 @@ OntoME is an information system that manages conceptual models based on an objec
 Namespaces are used to define and manage classes and properties. Projects are used to manage namespaces, with one namespace per project.
 A namespace that is open to modification has an ongoing version. This version can be modified. The same is true of new classes and properties. Additionally, there is one or more closed/published versions of the namespace that cannot be modified.
 
-The conceptual model can be serialized according to different semantic web standards, notably RDFS and OWL-DL. This demands the definition of a number of rules.
+The conceptual model can be serialised in accordance with various semantic web standards, particularly RDFS and OWL-DL. This requires the definition of various rules.
 
 
 [... more information to be added ] 
